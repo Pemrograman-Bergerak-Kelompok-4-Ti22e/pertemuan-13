@@ -1,0 +1,43 @@
+<ion-content>
+  <div class="login-wrapper">
+
+    <div class="login-brand">
+      <h1 class="brand-name">KurirTrack</h1>
+      <p class="brand-sub">Masuk untuk mulai bertugas</p>
+    </div>
+
+    <div class="login-card">
+
+      <div class="input-group">
+        <label class="input-label">Email</label>
+        <ion-item class="custom-input" lines="none">
+          <ion-input
+            type="email"
+            placeholder="email@kamu.com"
+            [(ngModel)]="email">
+          </ion-input>
+        </ion-item>
+      </div>
+
+      <div class="input-group">
+        <label class="input-label">Password</label>
+        <ion-item class="custom-input" lines="none">
+          <ion-input
+            type="password"
+            placeholder="••••••••"
+            [(ngModel)]="password">
+          </ion-input>
+        </ion-item>
+      </div>
+
+      <ion-button expand="block" class="login-btn" (click)="login()" [disabled]="isLoading">
+        Login
+      </ion-button>
+
+      <ion-button expand="block" fill="clear" class="register-btn" (click)="register()" [disabled]="isLoading">
+        Belum punya akun? Daftar
+      </ion-button>
+
+    </div>
+  </div>
+</ion-content>

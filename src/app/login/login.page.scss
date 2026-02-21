@@ -1,0 +1,131 @@
+ion-content {
+  --background: #f8f7ff;
+}
+
+.login-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100%;
+  padding: 32px 20px;
+  gap: 28px;
+}
+
+/* ==============================
+   BRAND
+   ============================== */
+
+.login-brand {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  text-align: center;
+}
+
+.brand-icon {
+  width: 68px;
+  height: 68px;
+  background: linear-gradient(135deg, #eef2ff, #e0e7ff);
+  border: 2px solid #c7d2fe;
+  border-radius: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 20px rgba(99, 102, 241, 0.15);
+
+  ion-icon {
+    font-size: 32px;
+    color: #6366f1;
+  }
+}
+
+.brand-name {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-weight: 800;
+  font-size: 30px;
+  color: #1a1a2e;
+  margin: 0;
+  letter-spacing: -0.5px;
+}
+
+.brand-sub {
+  font-size: 13px;
+  color: #9ca3af;
+  margin: 0;
+}
+
+/* ==============================
+   CARD
+   ============================== */
+
+.login-card {
+  width: 100%;
+  background: #ffffff;
+  border-radius: 24px;
+  border: 1.5px solid #ede9fe;
+  padding: 24px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  box-shadow: 0 8px 32px rgba(99, 102, 241, 0.08);
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.input-label {
+  font-size: 10px;
+  font-weight: 700;
+  color: #9ca3af;
+  letter-spacing: 1.8px;
+  text-transform: uppercase;
+  font-family: 'DM Mono', monospace;
+}
+
+.custom-input {
+  --background: #f8f7ff;
+  --border-radius: 14px;
+  --padding-start: 12px;
+  --padding-end: 12px;
+  --inner-padding-end: 0;
+  --color: #1a1a2e;
+  --placeholder-color: #d1d5db;
+  border-radius: 14px;
+  border: 1.5px solid #e5e7eb;
+  transition: border-color 0.2s;
+
+  &:focus-within {
+    border-color: #a5b4fc;
+  }
+}
+
+.input-icon {
+  font-size: 17px;
+  color: #c7d2fe;
+  margin-right: 8px;
+}
+
+.login-btn {
+  --background: #6366f1;
+  --background-activated: #4f52d4;
+  --color: #ffffff;
+  --border-radius: 14px;
+  --box-shadow: 0 4px 20px rgba(99, 102, 241, 0.3);
+  height: 50px;
+  font-size: 15px;
+  font-weight: 800;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  margin-top: 4px;
+}
+
+.register-btn {
+  --color: #a5b4fc;
+  font-size: 13px;
+  font-weight: 600;
+  height: 40px;
+}
